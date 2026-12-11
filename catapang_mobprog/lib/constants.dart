@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 // Facebook-inspired colors used throughout the application.
 const Color fbPrimary = Color(0xFF1877F2);
